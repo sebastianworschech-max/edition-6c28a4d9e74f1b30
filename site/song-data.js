@@ -24,6 +24,8 @@ export function prepareSongs(data) {
       && nonempty(song.title)
       && (song.subtitle === undefined || typeof song.subtitle === 'string')
       && (song.textSource === undefined || validTextSource(song.textSource))
+      && (song.textSources === undefined
+        || (Array.isArray(song.textSources) && song.textSources.every(validTextSource)))
       && Array.isArray(song.stanzas)
       && song.stanzas.every((lines) => Array.isArray(lines) && lines.length > 0 && lines.every(nonempty));
 

@@ -24,6 +24,7 @@ Dann [http://127.0.0.1:8000/](http://127.0.0.1:8000/) öffnen. Mit Strg+C beende
 | `subtitle` | Optionaler Untertitel. Das Feld kann fehlen. |
 | `stanzas` | Geordnete Liste der ausgewählten Strophen. Jede Strophe ist eine Liste ihrer Zeilen. Eine leere Liste markiert einen noch ausstehenden Liedtext. |
 | `textSource` | Optionaler Link zur vorläufigen Singfassung mit `label` und `url`. Er erscheint, solange die Strophenliste leer ist. |
+| `textSources` | Optionale Liste solcher Links für ein Medley oder mehrere Fassungen. Sie ersetzt dann `textSource`. |
 
 Trage die ausgewählten Liedzeilen unter `stanzas` ein. Verschiebe oder entferne für die Aufführung die jeweilige ganze Strophe. Speichere die Datei und lade die Seite neu.
 

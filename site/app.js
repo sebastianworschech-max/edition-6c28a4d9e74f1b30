@@ -6,7 +6,7 @@ const title = byId('song-title');
 const subtitle = byId('subtitle');
 const verses = byId('verses');
 const pendingText = byId('pending-text');
-const textSource = byId('text-source');
+const textSources = byId('text-sources');
 const previous = byId('previous');
 const next = byId('next');
 const smaller = byId('smaller');
@@ -87,14 +87,16 @@ function renderSong(index) {
   }));
   pendingText.hidden = song.stanzas.length > 0;
   byId('reading-tools').hidden = !pendingText.hidden;
-  textSource.hidden = pendingText.hidden || !song.textSource;
-  if (!textSource.hidden) {
-    textSource.textContent = song.textSource.label;
-    textSource.href = song.textSource.url;
-  } else {
-    textSource.removeAttribute('href');
-    textSource.textContent = '';
-  }
+  const sources = pendingText.hidden ? [] : song.textSources ?? [song.textSource].filter(Boolean);
+  textSources.hidden = sources.length === 0;
+  textSources.replaceChildren(...sources.map(({ label, url }) => {
+    const link = document.createElement('a');
+    link.className = 'outline-button';
+    link.rel = 'noreferrer nofollow';
+    link.textContent = label;
+    link.href = url;
+    return link;
+  }));
   byId('position').textContent = `${index + 1} von ${songs.length}`;
   previous.disabled = index === 0;
   next.disabled = index === songs.length - 1;

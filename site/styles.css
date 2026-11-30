@@ -288,9 +288,17 @@ h1:focus-visible {
   overflow-wrap: anywhere;
 }
 
-.pending-text a {
-  min-block-size: max(44px, 2.75rem);
+.text-sources {
+  display: grid;
+  justify-items: start;
+  gap: .5rem;
   margin-block-start: .8rem;
+}
+
+.text-sources a {
+  min-block-size: max(44px, 2.75rem);
+  max-inline-size: 100%;
+  text-align: start;
   font-weight: 650;
   text-underline-offset: .15em;
 }

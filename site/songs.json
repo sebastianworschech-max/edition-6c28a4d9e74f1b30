@@ -66,10 +66,20 @@
     "position": 7,
     "title": "Medley: Jingle Bells – Rock Around the Christmas Tree – Rudolf",
     "stanzas": [],
-    "textSource": {
-      "label": "Jingle Bells · historisches Liedblatt",
-      "url": "https://www.loc.gov/item/2023812429/"
-    }
+    "textSources": [
+      {
+        "label": "Jingle Bells · historisches Liedblatt",
+        "url": "https://www.loc.gov/item/2023812429/"
+      },
+      {
+        "label": "Rockin’ Around the Christmas Tree · Brenda Lee",
+        "url": "https://lyricsweb.com/song/brenda-lee/brenda-lee-rockin-around-the-christmas-tree"
+      },
+      {
+        "label": "Rudolph the Red-Nosed Reindeer · englische Fassung",
+        "url": "https://www.autry.com/clubhouse/christmas/geneautry_rudolphsong.php"
+      }
+    ]
   },
   {
     "id": "winter-wonderland",
@@ -146,9 +156,15 @@
     "position": 15,
     "title": "Lichterkinder",
     "stanzas": [],
-    "textSource": {
-      "label": "Noten und Texte der Lichterkinder",
-      "url": "https://www.lichterkinder.de/noten-und-texte"
-    }
+    "textSources": [
+      {
+        "label": "Lichterkinder · Original-Textblatt",
+        "url": "https://www.lichterkinder.de/media/pages/noten-und-texte/3beacc0af5-1793660349/lichterkinder-text.pdf"
+      },
+      {
+        "label": "Lichterkinder · Weihnachtsfassung zum Abgleich",
+        "url": "https://www.lichterkinder.de/media/pages/noten-und-texte/3131d46feb-1793660347/lichterkinder-singen-zur-weihnacht-text.pdf"
+      }
+    ]
   }
 ]
