@@ -4,9 +4,24 @@
     "position": 1,
     "title": "Schneeflöckchen, Weißröckchen",
     "stanzas": [
-      ["[Platzhalter für den Liedtext]"],
-      ["[Platzhalter für den Liedtext]"],
-      ["[Platzhalter für den Liedtext]"]
+      [
+        "Schneeflöckchen, Weißröckchen,",
+        "wann kommst du geschneit?",
+        "Du wohnst in den Wolken,",
+        "dein Weg ist so weit."
+      ],
+      [
+        "Komm, setz dich ans Fenster,",
+        "du lieblicher Stern,",
+        "malst Blumen und Blätter,",
+        "wir haben dich gern."
+      ],
+      [
+        "Schneeflöckchen, du deckst uns",
+        "die Blümelein zu.",
+        "Dann schlafen sie sicher",
+        "in himmlischer Ruh’."
+      ]
     ]
   },
   {
@@ -14,9 +29,15 @@
     "position": 2,
     "title": "Kling, Glöckchen, klingelingeling",
     "stanzas": [
-      ["[Platzhalter für den Liedtext]"],
-      ["[Platzhalter für den Liedtext]"],
-      ["[Platzhalter für den Liedtext]"]
+      [
+        "[Platzhalter für den Liedtext]"
+      ],
+      [
+        "[Platzhalter für den Liedtext]"
+      ],
+      [
+        "[Platzhalter für den Liedtext]"
+      ]
     ]
   }
 ]
