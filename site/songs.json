@@ -1,43 +1,130 @@
 [
   {
-    "id": "schneefloeckchen-weissroeckchen",
+    "id": "lasst-uns-froh-und-munter-sein",
     "position": 1,
-    "title": "Schneeflöckchen, Weißröckchen",
-    "stanzas": [
-      [
-        "Schneeflöckchen, Weißröckchen,",
-        "wann kommst du geschneit?",
-        "Du wohnst in den Wolken,",
-        "dein Weg ist so weit."
-      ],
-      [
-        "Komm, setz dich ans Fenster,",
-        "du lieblicher Stern,",
-        "malst Blumen und Blätter,",
-        "wir haben dich gern."
-      ],
-      [
-        "Schneeflöckchen, du deckst uns",
-        "die Blümelein zu.",
-        "Dann schlafen sie sicher",
-        "in himmlischer Ruh’."
-      ]
-    ]
+    "title": "Lasst uns froh und munter sein",
+    "stanzas": [],
+    "textSource": {
+      "label": "Vorläufige Singfassung öffnen",
+      "url": "https://www.liederprojekt.org/lied39117-Lasst_uns_froh_und_munter_sein.html"
+    }
   },
   {
-    "id": "kling-gloeckchen",
+    "id": "guten-tag-ich-bin-der-nikolaus",
     "position": 2,
-    "title": "Kling, Glöckchen, klingelingeling",
-    "stanzas": [
-      [
-        "[Platzhalter für den Liedtext]"
-      ],
-      [
-        "[Platzhalter für den Liedtext]"
-      ],
-      [
-        "[Platzhalter für den Liedtext]"
-      ]
-    ]
+    "title": "Guten Tag, ich bin der Nikolaus",
+    "stanzas": [],
+    "subtitle": "Rolf Zuckowski"
+  },
+  {
+    "id": "morgen-kommt-der-weihnachtsmann",
+    "position": 3,
+    "title": "Morgen kommt der Weihnachtsmann",
+    "stanzas": [],
+    "textSource": {
+      "label": "Historischen Liedtext öffnen",
+      "url": "https://www.lieder-archiv.de/morgen_kommt_der_weihnachtsmann-notenblatt_200018.html"
+    }
+  },
+  {
+    "id": "morgen-kinder-wirds-was-geben",
+    "position": 4,
+    "title": "Morgen, Kinder, wird’s was geben",
+    "stanzas": [],
+    "textSource": {
+      "label": "Vorläufige Singfassung öffnen",
+      "url": "https://www.liederprojekt.org/lied39126-Morgen_Kinder_wirds_was_geben.html"
+    }
+  },
+  {
+    "id": "marys-boy-child",
+    "position": 5,
+    "title": "Mary’s Boy Child",
+    "stanzas": []
+  },
+  {
+    "id": "christmas-time",
+    "position": 6,
+    "title": "Christmas Time",
+    "stanzas": [],
+    "subtitle": "Bryan Adams"
+  },
+  {
+    "id": "weihnachtsmedley",
+    "position": 7,
+    "title": "Medley: Jingle Bells – Rock Around the Christmas Tree – Rudolf",
+    "stanzas": [],
+    "textSource": {
+      "label": "Jingle Bells · historisches Liedblatt",
+      "url": "https://www.loc.gov/item/2023812429/"
+    }
+  },
+  {
+    "id": "winter-wonderland",
+    "position": 8,
+    "title": "Winter Wonderland",
+    "stanzas": []
+  },
+  {
+    "id": "feliz-navidad",
+    "position": 9,
+    "title": "Feliz Navidad",
+    "stanzas": []
+  },
+  {
+    "id": "alle-jahre-wieder",
+    "position": 10,
+    "title": "Alle Jahre wieder",
+    "stanzas": [],
+    "textSource": {
+      "label": "Vorläufige Singfassung öffnen",
+      "url": "https://liederprojekt.org/lied31655-Alle_Jahre_wieder.html"
+    }
+  },
+  {
+    "id": "o-du-froehliche",
+    "position": 11,
+    "title": "O du fröhliche",
+    "stanzas": [],
+    "textSource": {
+      "label": "Vorläufige Singfassung öffnen",
+      "url": "https://www.liederprojekt.org/lied31675-O_du_froehliche.html"
+    }
+  },
+  {
+    "id": "ihr-kinderlein-kommet",
+    "position": 12,
+    "title": "Ihr Kinderlein kommet",
+    "stanzas": [],
+    "textSource": {
+      "label": "Vorläufige Singfassung öffnen",
+      "url": "https://www.liederprojekt.org/lied31672-Ihr_Kinderlein_kommet.html"
+    }
+  },
+  {
+    "id": "mitten-in-der-nacht",
+    "position": 13,
+    "title": "Mitten in der Nacht",
+    "stanzas": []
+  },
+  {
+    "id": "stille-nacht-heilige-nacht",
+    "position": 14,
+    "title": "Stille Nacht, heilige Nacht",
+    "stanzas": [],
+    "textSource": {
+      "label": "Liedtext der Stille-Nacht-Gesellschaft",
+      "url": "https://www.stillenacht.at/text-und-musik"
+    }
+  },
+  {
+    "id": "lichterkinder",
+    "position": 15,
+    "title": "Lichterkinder",
+    "stanzas": [],
+    "textSource": {
+      "label": "Noten und Texte der Lichterkinder",
+      "url": "https://www.lichterkinder.de/noten-und-texte"
+    }
   }
 ]

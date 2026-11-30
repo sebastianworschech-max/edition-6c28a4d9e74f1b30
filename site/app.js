@@ -5,6 +5,8 @@ const reader = byId('reader');
 const title = byId('song-title');
 const subtitle = byId('subtitle');
 const verses = byId('verses');
+const pendingText = byId('pending-text');
+const textSource = byId('text-source');
 const previous = byId('previous');
 const next = byId('next');
 const smaller = byId('smaller');
@@ -83,6 +85,16 @@ function renderSong(index) {
     stanza.append(label, text);
     return stanza;
   }));
+  pendingText.hidden = song.stanzas.length > 0;
+  byId('reading-tools').hidden = !pendingText.hidden;
+  textSource.hidden = pendingText.hidden || !song.textSource;
+  if (!textSource.hidden) {
+    textSource.textContent = song.textSource.label;
+    textSource.href = song.textSource.url;
+  } else {
+    textSource.removeAttribute('href');
+    textSource.textContent = '';
+  }
   byId('position').textContent = `${index + 1} von ${songs.length}`;
   previous.disabled = index === 0;
   next.disabled = index === songs.length - 1;

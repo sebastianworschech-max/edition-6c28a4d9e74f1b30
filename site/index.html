@@ -38,7 +38,7 @@
         </div>
       </header>
       <div class="song-body">
-        <div class="reading-tools">
+        <div id="reading-tools" class="reading-tools">
           <span id="font-label">Schriftgröße</span>
           <div class="font-buttons" role="group" aria-labelledby="font-label">
             <button id="smaller" type="button" aria-label="Liedtext verkleinern">A−</button>
@@ -47,6 +47,10 @@
           <span id="font-status" class="visually-hidden" role="status"></span>
         </div>
         <div id="verses" class="verses"></div>
+        <div id="pending-text" class="pending-text" hidden>
+          <p>Der Liedtext für das Adventssingen folgt.</p>
+          <a id="text-source" class="outline-button" rel="noreferrer nofollow" hidden></a>
+        </div>
         <div class="end-ornament" aria-hidden="true">✦</div>
       </div>
     </article>

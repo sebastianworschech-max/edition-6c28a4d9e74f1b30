@@ -1,6 +1,15 @@
 const itemId = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const nonempty = (value) => typeof value === 'string' && value.trim().length > 0;
 
+function validTextSource(source) {
+  if (!nonempty(source?.label) || !nonempty(source?.url)) return false;
+  try {
+    return new URL(source.url).protocol === 'https:';
+  } catch {
+    return false;
+  }
+}
+
 export function prepareSongs(data) {
   if (!Array.isArray(data) || data.length === 0) {
     throw new Error('Die Lieddatei muss mindestens ein Lied enthalten.');
@@ -14,7 +23,8 @@ export function prepareSongs(data) {
       && Number.isSafeInteger(song.position) && song.position > 0 && !positions.has(song.position)
       && nonempty(song.title)
       && (song.subtitle === undefined || typeof song.subtitle === 'string')
-      && Array.isArray(song.stanzas) && song.stanzas.length > 0
+      && (song.textSource === undefined || validTextSource(song.textSource))
+      && Array.isArray(song.stanzas)
       && song.stanzas.every((lines) => Array.isArray(lines) && lines.length > 0 && lines.every(nonempty));
 
     if (!valid) throw new Error(`Ungültiger Lieddatensatz an Stelle ${index + 1}.`);
