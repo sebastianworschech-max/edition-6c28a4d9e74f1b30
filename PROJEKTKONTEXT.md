@@ -2,7 +2,7 @@
 
 Stand 30. November 2026. Das statische Weihnachtsliederbuch liegt lokal auf dem Arbeitsbranch `codex/liederbuch`. Die Anwendung startet beim ersten Lied und enthält eine Liedauswahl, feste Navigationsschaltflächen und eine lokal gespeicherte Leseschriftgröße.
 
-- Lokal enthält `site/songs.json` die 15 Liedpositionen für die Probeversion vom 6. Dezember. Position 7 umfasst das Medley. Vorläufige Textquellen sind verlinkt, Liedtexte und Strophenauswahl werden anhand der späteren Sheets ergänzt.
+- Lokal enthält `site/songs.json` die 15 Liedpositionen für die Probeversion vom 6. Dezember. Position 7 umfasst das Medley. Alle 15 Positionen haben einen vorläufigen Textquellen-Link. Beim Medley ist das historische Liedblatt für Jingle Bells verlinkt. Die verlinkten Gesangsfassungen für Mary’s Boy Child und Winter Wonderland sind Beispiele. Bei Mitten in der Nacht ist Rolf Zuckowskis Fassung als mögliche Zuordnung markiert. Liedtexte und Strophenauswahl sind bis zu den späteren Sheets offen.
 - `README.md` beschreibt den lokalen Start, die Liedpflege, GitHub Pages und den QR-Export.
 - `.github/workflows/pages.yml` verwaltet das freigegebene Deployment. Der endgültige Zufallspfad kommt aus dem Repository-Secret `BOOK_PATH`.
 - Der Beispielstand `3aebe3e` liegt auf `origin/main` im öffentlichen Repository `edition-6c28a4d9e74f1b30` und ist über GitHub Pages erreichbar. Deployment 46463168615 war erfolgreich. Die Seite öffnete im privaten Browserfenster direkt das erste Lied mit drei Strophen. Die neutrale Projekt-URL und `noindex, nofollow` sind bestätigt. Das temporäre Actions-Paket ist gelöscht. Für kommende Deployments den bestehenden Wert von `BOOK_PATH` beibehalten.

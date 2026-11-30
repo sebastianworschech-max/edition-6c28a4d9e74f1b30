@@ -14,7 +14,11 @@
     "position": 2,
     "title": "Guten Tag, ich bin der Nikolaus",
     "stanzas": [],
-    "subtitle": "Rolf Zuckowski"
+    "subtitle": "Rolf Zuckowski",
+    "textSource": {
+      "label": "Textblatt von Musik für Dich",
+      "url": "https://images.universal-music.de/img/assets/474/474246/195/liedtext-guten-tag-ich-bin-der-nikolaus.pdf"
+    }
   },
   {
     "id": "morgen-kommt-der-weihnachtsmann",
@@ -40,14 +44,22 @@
     "id": "marys-boy-child",
     "position": 5,
     "title": "Mary’s Boy Child",
-    "stanzas": []
+    "stanzas": [],
+    "textSource": {
+      "label": "Text · Harry-Belafonte-Fassung",
+      "url": "https://lyricsweb.com/song/harry-belafonte/harry-belafonte-marys-boy-child"
+    }
   },
   {
     "id": "christmas-time",
     "position": 6,
     "title": "Christmas Time",
     "stanzas": [],
-    "subtitle": "Bryan Adams"
+    "subtitle": "Bryan Adams",
+    "textSource": {
+      "label": "Liedtext von Bryan Adams öffnen",
+      "url": "https://lyricsweb.com/song/bryan-adams/bryan-adams-christmas-time"
+    }
   },
   {
     "id": "weihnachtsmedley",
@@ -63,13 +75,21 @@
     "id": "winter-wonderland",
     "position": 8,
     "title": "Winter Wonderland",
-    "stanzas": []
+    "stanzas": [],
+    "textSource": {
+      "label": "Text · Dean-Martin-Fassung",
+      "url": "https://lyricsweb.com/song/dean-martin/dean-martin-winter-wonderland"
+    }
   },
   {
     "id": "feliz-navidad",
     "position": 9,
     "title": "Feliz Navidad",
-    "stanzas": []
+    "stanzas": [],
+    "textSource": {
+      "label": "Liedtext von José Feliciano öffnen",
+      "url": "https://lyricsweb.com/song/jose-feliciano/jose-feliciano-feliz-navidad"
+    }
   },
   {
     "id": "alle-jahre-wieder",
@@ -105,7 +125,11 @@
     "id": "mitten-in-der-nacht",
     "position": 13,
     "title": "Mitten in der Nacht",
-    "stanzas": []
+    "stanzas": [],
+    "textSource": {
+      "label": "Textblatt · mögliche Fassung von Rolf Zuckowski",
+      "url": "https://images.universal-music.de/img/assets/474/474353/195/liedtext-mitten-in-der-nacht.pdf"
+    }
   },
   {
     "id": "stille-nacht-heilige-nacht",
