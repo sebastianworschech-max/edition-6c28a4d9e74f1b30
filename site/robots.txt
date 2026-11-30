@@ -1,0 +1,3 @@
+# Seiten enthalten noindex, nofollow. Crawler müssen diese Angabe lesen können.
+User-agent: *
+Disallow:

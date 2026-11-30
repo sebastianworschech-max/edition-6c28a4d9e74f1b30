@@ -1,0 +1,22 @@
+[
+  {
+    "id": "schneefloeckchen-weissroeckchen",
+    "position": 1,
+    "title": "Schneeflöckchen, Weißröckchen",
+    "stanzas": [
+      ["[Platzhalter für den Liedtext]"],
+      ["[Platzhalter für den Liedtext]"],
+      ["[Platzhalter für den Liedtext]"]
+    ]
+  },
+  {
+    "id": "kling-gloeckchen",
+    "position": 2,
+    "title": "Kling, Glöckchen, klingelingeling",
+    "stanzas": [
+      ["[Platzhalter für den Liedtext]"],
+      ["[Platzhalter für den Liedtext]"],
+      ["[Platzhalter für den Liedtext]"]
+    ]
+  }
+]

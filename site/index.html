@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4eee2">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="advent-songbook" content="1">
+  <title>Liederbuch · Adventssingen</title>
+  <link rel="icon" href="./assets/book.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="wordmark">
+        <img src="./assets/book.svg" alt="" width="42" height="42">
+        <span>Adventssingen <small>Familienliederbuch</small></span>
+      </div>
+      <button id="open-contents" class="outline-button" type="button" aria-haspopup="dialog" disabled>
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <path d="M9 6h11M9 12h11M9 18h11M4 6h.1M4 12h.1M4 18h.1"/>
+        </svg>
+        Inhaltsverzeichnis
+      </button>
+    </div>
+  </header>
+
+  <main id="reader" class="reader" aria-label="Liedansicht" tabindex="0">
+    <article id="song" class="sheet" aria-labelledby="song-title" hidden>
+      <header class="song-header">
+        <div class="song-heading">
+          <div class="title-ornament" aria-hidden="true">✦</div>
+          <h1 id="song-title" tabindex="-1"></h1>
+          <p id="subtitle" class="subtitle" hidden></p>
+        </div>
+      </header>
+      <div class="song-body">
+        <div class="reading-tools">
+          <span id="font-label">Schriftgröße</span>
+          <div class="font-buttons" role="group" aria-labelledby="font-label">
+            <button id="smaller" type="button" aria-label="Liedtext verkleinern">A−</button>
+            <button id="larger" type="button" aria-label="Liedtext vergrößern">A+</button>
+          </div>
+          <span id="font-status" class="visually-hidden" role="status"></span>
+        </div>
+        <div id="verses" class="verses"></div>
+        <div class="end-ornament" aria-hidden="true">✦</div>
+      </div>
+    </article>
+    <div id="loading" class="message" role="status" hidden>Lied wird geladen …</div>
+    <div id="load-error" class="message" hidden>
+      <p role="alert">Die Lieder konnten nicht geladen werden.</p>
+      <button id="retry" class="primary-button" type="button">Erneut versuchen</button>
+    </div>
+    <noscript><p class="message">Bitte aktiviere JavaScript im Browser, um das Liederbuch zu öffnen.</p></noscript>
+  </main>
+
+  <footer id="navigation" class="page-footer" hidden>
+    <nav class="page-nav" aria-label="Liednavigation">
+      <button id="previous" class="outline-button" type="button">Zurück</button>
+      <span id="position" class="position"></span>
+      <button id="next" class="primary-button" type="button">Weiter</button>
+    </nav>
+  </footer>
+
+  <dialog id="contents" aria-labelledby="contents-title">
+    <div class="contents-header">
+      <h2 id="contents-title">Inhaltsverzeichnis</h2>
+      <form method="dialog"><button class="outline-button" type="submit">Schließen</button></form>
+    </div>
+    <ol id="song-list" class="song-list"></ol>
+  </dialog>
+</body>
+</html>
