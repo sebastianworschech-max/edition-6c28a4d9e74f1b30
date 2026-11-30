@@ -281,28 +281,6 @@ h1:focus-visible {
   white-space: pre-line;
 }
 
-.pending-text {
-  margin-block: 1.35rem 1.8rem;
-  color: var(--muted);
-  line-height: 1.5;
-  overflow-wrap: anywhere;
-}
-
-.text-sources {
-  display: grid;
-  justify-items: start;
-  gap: .5rem;
-  margin-block-start: .8rem;
-}
-
-.text-sources a {
-  min-block-size: max(44px, 2.75rem);
-  max-inline-size: 100%;
-  text-align: start;
-  font-weight: 650;
-  text-underline-offset: .15em;
-}
-
 .end-ornament { justify-content: center; }
 
 .page-footer {
